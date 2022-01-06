@@ -2,4 +2,6 @@ Welcome to the WUT wiki!
 
 ## Important links
 
-<a href="https://github.com/basharast/wut/wiki/Commander-Script">Commander Script</a>
+<a href="https://github.com/basharast/wut/tree/main/Commander">Commander Demos</a>
+
+<a href="https://github.com/basharast/wut/wiki/Commander-Script">Commander Documentation</a>
