@@ -1,6 +1,13 @@
 # About
-Commander script built to expose C# functions as simple instructions
+Commander script built to expose C# functions as simple instructions, and mix them with batch script commands
+
 made to be similar to Batch script as it will provide a GUI solution for those who need to make their scripts more easy to use.
+
+As partial solution to avoid UWP restriction.. if your script will deal with batch script get **Telnet Server** from <a href="https://github.com/basharast/TelnetServer">Here</a>
+
+To allow the app for using telnet under **localhost** please run the following command in **Command Prompt** as Administrator
+
+`checknetisolation loopbackexempt -a -n=WinUniveralTool_eyr0bca9nc39y`
 
 # Contents
 - Structure
@@ -43,6 +50,16 @@ When you see timeout parameter. means you have to enter the value in **milliseco
 
 1 Second ~ 1000 millisecond
 
+<br/>
+
+### Batch script commands
+
+If you want to run batch script command (telnet), just write it directly 
+
+because any unrecognized command will be considered as Batch script
+
+or you can call the script from `.bat` file by placing the path directly in the script **(script bundle recommended in this case)**
+
 
 <br/>
 
@@ -66,3 +83,281 @@ You can add comments inside your script like any other language
 `::Comment (like in Batch)`
 
 `#Comment (like in PowerShell)`
+
+<br/>
+
+## Script Conditions
+
+The main conditions statements are `is`, `when`, `else`
+
+Commander compiler support boundaries, and that will help to avoid any confusing with large code
+
+multi level conditions strongly supported.
+
+```
+is condition{
+//Write commands here
+}else{
+//Write commands here
+}
+```
+
+
+the example above can be used without 
+```
+is condition
+//Write commands here
+else
+//Write commands here
+end
+```
+
+More details available in commands list below
+
+<br/>
+
+## Script Functions
+
+Commander support functions, and same as conditions you can also use boundaries
+
+the main command for defining function is `func`, usage like:
+
+```
+func [functionName]{
+//Commands here
+}
+```
+
+More details available in commands list below
+
+<br/>
+
+***
+# Constants
+
+This list contain some important folders/values you may need:
+
+`$InstallFolder`:App install location (full path)
+
+`$Assets`: App assets location (full path)
+
+`$DownloadsFolder`: Current downloads folder (full path)
+
+`$ScriptLocation`: Script folder (full path)
+
+`$CacheFolder`: App cache folder (full path)
+
+`$TempFolder`: App temp folder (full path)
+
+`$LocalFolder`: App local folder (full path)
+
+`$AppIcons`: App icons (Windows11, XP..etc)
+
+`$AppTheme`: App theme (System, Dark, Light)
+
+`$CurrDateTime`: Current data-time
+
+`$ScreenWidth`: Screen width
+
+`$ScreenHeight`: Screen height
+
+`$OutputStatus`: Current status message (in-app)
+
+`$AppVer`: Current app version
+
+`$DeviceType`: Device type, can be the following:
+
+- Mobile
+- Desktop
+- Tablet
+- IoT
+- SurfaceHub
+- Xbox
+- Unknown
+
+`$Model`: Current device model
+
+`$Battery`: Battery level (without %) ('none' or '255' when not available)
+
+`$Build`: Current system build
+
+`$Memory`: Memory usage
+
+`$Host`: Current device IP ('none' when not available)
+
+`$ACState`: Current AC start (Online or Offline)
+
+`$Random`: Random name
+
+`$FailedLinks`: Failed downloads links (related to download commands)
+
+`$FailedNames`: Failed downloads names (related to download commands)
+
+`$Internet`: 0 or 1 (0->No internet, 1->Internet active)
+
+`$TimeTicks`: Total ticks (637644400633551041)
+
+`$Time`: Current data-time (8/12/2021 10:03:35 PM)
+
+`$AccX` , `$AccY` , `$AccZ`: Accelerometer Reading - (use `round:$AccX`  to get short value)
+
+`$GyrX` , `$GyrY` , `$GyrZ`: Gyrometer Reading - (use `round:$AccX`  to get short value)
+
+Accelerometer & Gyrometer  required `sensors` directive (read about directives below)
+
+`$Key`: Current keyboard key **[`keyboard` directive required]**
+
+`$ScriptID`: will be replace by current script ID
+
+
+
+<br/>
+
+***
+
+# Directives
+
+Directives will inform the compiler with important instructions before starting the script
+
+They Need to be in the first **3 lines** of the script without any empty lines between them...otherwise they will be ignored
+
+directives can be in one line like: 
+
+`directive1,directive2,..`
+
+
+## Directives List
+
+`notelnet`: Ignore telnet connection
+
+`backw`: Allow the script to run in background
+
+`noclean`: Prevent the script remove by the clean button 
+
+`sensors`: Activate sensors values 
+
+`keyboard`: Activate keyboard values 
+
+
+<br/>
+
+***
+
+# Tricks
+
+There is few options will allow you to avoid UWP restrictions and get more advanced usage
+
+## Script Bundle
+
+As UWP will prevent any access outside the LocalData folder
+
+you cannot use any command that required direct path without picking the file
+
+So this feature will help you to avoid that.
+
+
+### Create script bundle
+
+First: The main script should be named '**main.wutc**' or the script will not work (You will get error 'No script entry found')
+
+1. Compress your script + other contents as zip, 7z or rar (The files not the parent folder)
+
+2. Change the extension to .wutz
+
+3. You are ready to run the script with all it's libraries
+
+**Note:** Password protected scripts supported (Only for ZIP legacy encryption)
+
+
+**Explain:** Commander will move the script and extract the files to TemporaryFolder and start it from there
+
+<br/>
+
+## Script Update
+
+As your script may subject to improvements and fixes, update command made to make your script able to be updated
+
+Commander will ask if the user want to update or not in case of any change
+
+the update will work for both normal and bundled scripts
+
+for bundled scripts you can update only **main.wutc**
+
+**EXAMPLE:**
+
+just place `update` command along with script link anywhere in your script and when the compiler reach to it, will processed with update checkup
+
+`update https://.....scripturl.....`
+
+
+<br/>
+
+## Targeting
+
+You can use  `mintarget` command in your script so it will break if the app version is less
+
+**EXAMPLE:**
+
+`mintarget 1.2.0`
+
+
+<br/>
+
+## Debug
+
+If you are new in Commander you may stuck in few places, `debug` mode made to give you detailed output so you can easily solve any issue
+
+**EXAMPLE:**
+
+`debug state`
+
+_state: 0 (no debug) - 1 (debug) enabled_
+
+Debug logs will be stored in **downloads** folder, if not assigned will be stored in **local folder**
+
+You can also activate telnet log from WUT **Settings->Telnet->Telnet Log**
+
+
+<br/>
+
+## Startup Scripts
+
+If you want to start some scripts with the app startup:
+
+1. Create new folder inside **Downloads Folder** called '**Startup**'
+
+2. Put the scripts inside it
+
+3. Done, the scripts will run once the app startup
+
+
+**Note:** Downloads folder means the one that selected by the user in WUT settings and NOT Windows Downloads folder
+
+
+<br/>
+
+## Replace Sensitive
+
+You can switch the replace case sensitive during the script by using
+
+`rcase state`
+
+_default state is match_
+
+**EXAMPLE:**
+
+`rcase ignore`
+
+
+Now Commander will replace any match  and ignore the case of the letter
+
+try always to avoid using similar ids:
+
+if we have `[urlArea]` and `[UrlAreaInput]` when `rcase` is **ignore**
+
+`[UrlAreaInput]` will get replace by half `[UrlAreaInput]`
+
+to reset to the default state:
+
+`rcase match`
+
