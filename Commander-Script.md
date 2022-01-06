@@ -1,5 +1,5 @@
 # About
-Commander script built to expose C# functions as simple instructions, and mix them with batch script commands
+Commander script built to expose C# functions with simple instructions, and mix them with batch script commands
 
 made to be similar to Batch script as it will provide a GUI solution for those who need to make their scripts more easy to use.
 
