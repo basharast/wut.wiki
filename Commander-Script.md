@@ -14,7 +14,7 @@ To allow the app for using telnet under **localhost** please run the following c
 - Constants
 - Directives
 - Tricks
-- Commands
+- <a href="https://github.com/basharast/wut/wiki/Script-Commands">Commands<a>
 
 
 ## Structure
@@ -360,4 +360,8 @@ if we have `[urlArea]` and `[UrlAreaInput]` when `rcase` is **ignore**
 to reset to the default state:
 
 `rcase match`
+<br/>
 
+***
+
+<a href="https://github.com/basharast/wut/wiki/Script-Commands">Click Here to view commands<a>
