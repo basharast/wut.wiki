@@ -1504,3 +1504,703 @@ if you want only one button just use empty value for `button2`
 you can add default value to any button: `button|defaultValue`
 
 if you want only one button just use empty value for `button2`
+
+
+<br/>
+
+***
+
+# Visuals
+
+`icon`: used to change the script icon (inside downloads queue)
+
+**COMMAND STRUCTURE:**
+
+`icon` fullpath
+
+you can use built-in icons with this URI: 
+
+`ms-appx:///Assets/Icons/$AppIcons/security.png`
+
+***
+
+`status`: used to display custom message to the script status
+
+**COMMAND STRUCTURE:**
+
+`status message`
+
+***
+
+`statust`: used to display custom message to the script type
+
+**COMMAND STRUCTURE:**
+
+`statust message`
+
+***
+
+`statusd`: used to display custom message to the script size
+
+**COMMAND STRUCTURE:**
+
+`statusd message`
+
+***
+
+`statuslink`: used to link the status message with file content
+
+**COMMAND STRUCTURE:**
+
+`statuslink [folderID];, fileName`
+
+this command is very helpful if you want to track status from `.bat` file
+
+or to track the telnet command status
+
+the command will hold the script until the file created
+
+to stop the monitor process just call `status` command
+
+***
+
+`progress`: used to display custom message to the script status
+
+**COMMAND STRUCTURE:**
+
+`progress percentage`
+
+percentage as number only, don't add '`%`' to the value
+
+Set progress to `-1` to hide it
+
+Set progress to `fake` show fake progress move
+
+use progress `release` to make the progress complete (if fake)
+
+regarding to `fake`, you can set the maximum random value like: `fake|1000`
+
+so the `fake` progress will get random delay between 0 to 1000 milliseconds
+
+***
+
+`progresslink`: used to link the progress value with file content
+
+**COMMAND STRUCTURE:**
+
+`progresslink [folderID];, fileName`
+
+this command is very helpful if you want to track progress  from `.bat` file
+
+or to track the telnet command progress
+
+the command will hold the script until the file created
+
+to stop the monitor process just call `progress` command
+
+***
+
+`notify`: used to push custom notification
+
+**COMMAND STRUCTURE:**
+
+`notify title;, message;, timeout`
+
+set `timout` to `0` to ignore the timeout limit
+
+`timeout in milliseconds`
+
+***
+
+`notifyl`: used to push custom local notification
+
+**COMMAND STRUCTURE:**
+`notifyl type;, message;, icon;, timeout`
+
+`timeout` in milliseconds
+
+`type`: can be `normal`, `success`, `error`, `warn`
+
+or any custom color (direct [red, green..etc] or hex [#FF0000])
+
+`type` will be used only to set the background color
+
+use `0` if you don't need `icon`
+
+for more icons <a href="https://docs.microsoft.com/en-us/windows/apps/design/style/segoe-ui-symbol-font">Click Here</a>
+
+and select use only the unicode like: `E700`
+
+***
+
+`log`: used to log custom message to the app local log with display
+
+**COMMAND STRUCTURE:**
+
+`log message`
+
+you can log from varaible 
+
+**EXAMPLE:**
+`log [variableID]|V`
+
+***
+
+`barp`: used to show status bar progress (only for mobile)
+
+**COMMAND STRUCTURE:**
+
+`barp state`
+
+`state`: `0` means stop, `1` means start
+
+by default status bar progress will be stopped once the script finished
+
+
+<br/>
+
+***
+
+# Encryption
+
+`encrypt`: encrypt file
+
+**COMMAND STRUCTURE:**
+
+`encrypt [fileID];, [folderID]`
+
+App key will be used for encryption
+
+`folderID`: used as save folder
+
+***
+
+`decrypt`: decrypt file
+
+**COMMAND STRUCTURE:**
+
+`decrypt [fileID];, [folderID]`
+
+App key will be used for decryption
+
+`folderID`: used as save folder
+
+
+<br/>
+
+***
+
+# Forms
+
+`element`: used to create new element for settings page
+
+**COMMAND STRUCTURE:**
+
+`element [elementID];, type;, value;, description;, hint;, tabName`
+
+`type`: `Combo` - `Switch` - `TextBox` 
+
+`[elementID]`: is like any variable will contain the current value
+
+`value`: will be based on type
+
+* for `Combo`: value1|value2|value3
+* for `Switch`: 0 or 1 (Off - On)
+* for `TextBox`: any text content (empty value is possible)
+
+`tabName`: will be used to group the elements in one tab (cannot be empty)
+
+**Hint:** in case of Combo hint will be used as default value (hint will be ignored for `Switch`)
+
+***
+
+`container`: used to create container for form elements
+
+**COMMAND STRUCTURE:**
+
+`container [containerID];, tabName1,tabName2,tabName3`
+
+***
+
+`form`: used to create settings page
+
+**COMMAND STRUCTURE:**
+
+`form [formID];, title;, [containerID];, button1;, button2`
+
+`formID` will return the pressed button's value
+
+all form elements will update and save the values directly
+
+form will by default save the structure as `formID.frm` in the `$LocalFolder` if you want to reset the elements, delete this file each time before calling the command
+
+**EXAMPLE:**
+
+```
+element [textElement];, TextBox;,  ;, Test text box;, enter text;, General
+element [switchElement];, Switch;, 0;, Test switch;, switch element;, General
+element [ComboElement];, Combo;, First|Second|Third;, Test combo;, Second;, General
+container [containerID];, General
+form [formID];, Test Form;, [containerID];, Reset;, Close
+```
+
+<br/>
+
+***
+
+# Extra
+
+`clipboard`: send custom text to clipbloard
+
+**COMMAND STRUCTURE:**
+
+`clipboard title;, message;, text`
+
+`title`, `message`: used for the notification
+
+`text:` the content you need to send to clipboard
+
+***
+
+`rand`: get random number between max and min value
+
+**COMMAND STRUCTURE:**
+
+`rand [variableID];, min;, max`
+
+if any wrong value entered for min or max default values will be used
+
+`min` (default): 0
+`max` (default): 1000
+
+`rand` command can be extended with `seed` option:
+
+`rand [variableID];, min;, max;, seed`
+
+***
+
+`psave`: save value to app data
+
+**COMMAND STRUCTURE:**
+
+`psave [variableID];, value`
+
+***
+
+`pget`: get value from app data
+
+**COMMAND STRUCTURE:**
+
+`pget [variableID];, default`
+
+`default`: will be returned in case the variable is not found in app data
+
+***
+
+`zip`: used to zip folder
+
+**COMMAND STRUCTURE:**
+
+`zip [sourceID];, [targetID];, fileName`
+
+be sure that you have access to `sourceID`, `targetID`
+
+***
+
+`unzip`: used to zip folder
+
+**COMMAND STRUCTURE:**
+
+`unzip [fileID];, [folderID]`
+
+be sure that you have access to `folderID`
+
+progress is linked with this command and will show the current percentage
+
+***
+
+`ocr`: used extract text from images
+
+**COMMAND STRUCTURE:**
+
+`ocr [outputID];, [fileID];, language`
+
+`language` should be in short format like: `en, ar, ch, fr` you can use only one language per command
+
+***
+
+`speak`: used to speak custom text
+
+**COMMAND STRUCTURE:**
+
+`speak text;, gender`
+
+`gender`: `male` or `female`
+
+***
+
+`speakf`: used to save text speak to file 
+
+**COMMAND STRUCTURE:**
+
+`speakf text;, gender;, [fileID]`
+
+`gender`: `male` or `female`
+
+use `createf` to generate file
+
+***
+
+`speakr`: used for SpeechRecognizer
+
+**COMMAND STRUCTURE:**
+`speakr [variableID];, filling`
+
+filling: like "Phone"..etc
+
+THIS COMMAND NOT TESTED AND THERE IS NO SAMPLES FOR IT YET
+
+<br/>
+
+***
+
+# GPIO
+
+`gopen`: Opens a connection to I/O (GPIO) pin in exclusive mode
+
+**COMMAND STRUCTURE:**
+
+`gopen [pinID];, pinNumber`
+
+For errors read: <a href="https://docs.microsoft.com/en-us/uwp/api/windows.devices.gpio.gpiocontroller.openpin"> Click Here</a>
+
+To use specific open mode use |S with pinNumber to Opens the GPIO pin as shared, so that other connections in SharedReadOnly mode to the pin can be opened
+
+***
+
+`gwrite`: Drives the specified value onto the general purpose I/O (GPIO) pin according to the current drive mode for the pin if the pin is configured as an output, or updates the latched output value for the pin if the pin is configured as an input
+
+**COMMAND STRUCTURE:**
+
+`gwrite [pinID];, state`
+
+`state`: `0` or `1` (Low - High)
+
+***
+
+`gread`: Reads the current value of the general-purpose I/O (GPIO) pin.
+
+**COMMAND STRUCTURE:**
+
+`gread [outputID];, [pinID]`
+
+`variableID`: `0` or `1` (Low or High)
+
+***
+
+`gclose`: Closes the general-purpose I/O (GPIO) pin and releases the resources associated with it.
+
+**COMMAND STRUCTURE:**
+
+`gclose [pinID]`
+
+
+<br/>
+
+***
+
+# Telnet
+
+
+`telnet`: used to create new telnet client
+
+**COMMAND STRUCTURE:**
+
+`telnet [telnetID];, hostIP;, hostPort`
+
+by default all non-commander commands will be sent to telnet
+so you can use this command so more advanced usage but not required
+
+***
+
+`telnetp`: used to create new telnet client with authentication
+
+**COMMAND STRUCTURE:**
+
+`telnetp [telnetID];, hostIP;, hostPort;, user;, pass`
+
+by default all non-commander commands will be sent to telnet
+so you can use this command so more advanced usage but not required
+
+***
+
+`send`: used to send command using specific telnet client
+
+**COMMAND STRUCTURE:**
+
+`send [telnetID];, (command)`
+
+As I said before these commands for specific usage and it's not required to execute command
+you can always write the telnet command 'as is' in the script
+
+***
+
+`reconnect`: used to re-generate the telnet client and connection
+
+**COMMAND STRUCTURE:**
+
+`reconnect [telnetID]`
+
+***
+
+`close`: used to close the telnet client connection
+
+**COMMAND STRUCTURE:**
+`close [telnetID]`
+
+<br/>
+
+***
+
+# Processes / Timers
+
+`process`: used to create new process that can handle telnet commands
+
+**COMMAND STRUCTURE:**
+
+`process [processID];, (command);, [telnetID]`
+
+command can be file as well like (`run.bat`)
+
+this process will not start by default, look at `start`, `stop` commands below
+
+if you want to use custom non-telnet command use `0` for `telnetID`
+
+this command can deal with all commander commands
+
+the script will wait until the process finish 
+
+(you can use it with task if you don't need to wait)
+
+***
+
+`task`: used to create new task that can handle specific process
+
+**COMMAND STRUCTURE:**
+
+`task [taskID];, [processID]`
+
+this task will not start by default, look at `start`, `stop` commands below
+
+call task when you need to execute command without waiting
+
+***
+
+`timer`: used to create new timer with specific process each 'x' time 
+
+**COMMAND STRUCTURE:**
+
+`timer [timerID];, [processID];, interval`
+
+this timer will not start by default, look at `start`, `stop` commands below
+
+-it's important to `stop` the timer when the script done, or it will keep working even after the script finish
+
+-all the timers that started by the current script will be stopped and removed once the script removed from the queue
+
+***
+
+`start`: used to start `process`, `task` or `timer` by specific ID
+
+**COMMAND STRUCTURE:**
+
+`start [targetID]`
+
+***
+
+`stop`: used to stop `process`, `task` or `timer` by specific ID
+
+**COMMAND STRUCTURE:**
+
+`stop [targetID]`
+
+***
+
+## Events
+
+`onStart`: will be called when `process`, `task` or `timer` started
+
+**COMMAND STRUCTURE:**
+
+`onStart [targetID];, [processID]`
+
+***
+
+`onFinish`: will be called when process, task or timer finished
+
+**COMMAND STRUCTURE:**
+
+`onFinish [targetID];, [processID]`
+
+***
+
+`onClose`: will be called when telnet connection closed for specific ID
+
+**COMMAND STRUCTURE:**
+
+`onClose [telnetID];, [processID]`
+
+
+<br/>
+
+***
+
+# DLLs
+
+`load`: this command used to load specific dll file to the memory
+
+**COMMAND STRUCTURE:**
+
+`load [variableID];, dllFile`
+
+`variableID` will contain the pointer value
+
+I don't know actual usage for this command but may help someone for advanced usage
+
+***
+
+`unload`: this command used to unload specific dll file from the memory
+
+**COMMAND STRUCTURE:**
+
+`unload pointerValue;, [outputID]`
+
+`outputID` is a variable that will handle the unload state
+
+<br/>
+
+***
+
+# Encoding
+
+`images2video`: convert images to video - or convert video
+
+**COMMAND STRUCTURE:**
+
+`images2video [folderID];, outputFile;, [imagesFolder];, imagesType;, options`
+
+options structure is:
+
+`framerate:value|bitrate:value|width:value|height:value|fps:value|audio:[fileID]`
+
+you don't have add all of them, just add what is required by your needs
+
+if you have to use the param, you can set it to 'none' if it's not active
+
+**Note:** it's prefered to use variable for the video name
+
+so when the file exits the variable will updated to the new name
+
+
+`deloriginal:0`
+
+this option by defaul is `1` set it to `0` to prevent the script from remov the images folder
+
+
+`orderbyname:1`
+
+if you didn't assign orderbyname it will order the files by creation date
+
+
+`imagesize:1`
+
+if imagesize not added, will use the screen w/h or the custom values
+
+
+`matchfps:1`
+
+`matchfps` will use the exact FPS for the output video, framerate usually used to define how many clip per second and the output video by default will use auto fps
+
+
+`clipduration:1`
+
+value in 'seconds', default will be calucalted based on fps (Ex. 17/1000)
+
+when you assign this param, each image will stay for x second
+
+
+`type:mp4`
+
+type used to define the output type (mp4 by default), can be:
+
+mp4, avi, hevc, wmv, mp3, wav, flac, wma
+
+
+`stabilize:1`
+
+for videos only, will be ignored for images
+
+
+`zoom:value`
+
+adjust zoom level for all clips, value in float exam. `0.5`
+
+
+`saturation:value`
+
+adjust saturation for all clips, value in float exam. `0.3`
+
+
+`volume:value`
+
+adjust saturation for all clips, value in double exam. `0.3 `
+
+(defaul is 1 lowset is 0.. any greater value than 1 will be like boost audio)
+
+
+`chroma:value`
+
+apply chroma key, value is the color name exam. green
+
+set it to `none` if you want to use it in active
+
+color value can be hexColor exam. `#00FF00`
+
+value can be extended to `chroma:color-tolerance-feather`
+
+`tolerance`: in float, exam. 0.1 (max 1.0)
+
+`feather`: 1 or 0 (active or disabled)
+
+
+`background:value`
+
+add clip background, details will be later (NOT TESTED)
+
+
+`subtype:value`
+
+for subtype visit: <a href="https://docs.microsoft.com/en-us/uwp/api/windows.media.mediaproperties.videoencodingproperties.subtype">Click Here</a>
+
+
+`outputFile` is the video name only (extension will added automaticly)
+
+`bitrate` in kb like 3000
+
+output will be MP4 video file (by default) unless you changed the type:.. param
+
+if your `[imagesFolder]` inside the `[folderID]`
+
+use the `imagesFolderName|I` insead of `[imagesFolder]`
+
+you can add `|F` to the `imagesFolder` if you want to covert a video file instead of images (Direct file)
+
+Mixed content images/video should be fine
+
+imagesType can be mixed `png|jpg|mp4`
+
+progress is linked by default with this command
+
+
+End of the documentation
+All rights reserved to Bashar Astifan
