@@ -155,6 +155,8 @@ This list contain some important folders/values you may need:
 
 `$AppTheme`: App theme (System, Dark, Light)
 
+`$AppLang`: App language _(ar-AR;de-DE;en-US;es-ES;fr-FR;it-IT;fa-IR;ru-RU;el-GR;hi-IN;ja-JP;si-LK;ta-LK;tr-TR;ur-IN;zh-CH)_
+
 `$CurrDateTime`: Current data-time
 
 `$ScreenWidth`: Screen width
