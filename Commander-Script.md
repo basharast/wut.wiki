@@ -429,7 +429,7 @@ if([fileContents]~x){
 }
 ```
 
-as you see, we inform Commander to get `[fileContents]` from storage and deal with it's value internally without placing the value into the runtime output.
+as you see, we inform Commander to get `[fileContents]` from cache storage and deal with it's value internally without placing the value into the runtime output.
 
 
 
