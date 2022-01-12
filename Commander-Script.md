@@ -362,6 +362,47 @@ if we have `[urlArea]` and `[UrlAreaInput]` when `rcase` is **ignore**
 to reset to the default state:
 
 `rcase match`
+
+
+<br/>
+
+***
+
+# Storage
+
+Commander has it's own cache storage, when you call files / folders picker it will cache the request for future usage
+
+also any defined  variable will be cached.
+
+The cache will be global can be used by multiple script
+
+there is two ways to clean the cache:
+
+- call `clear all` command at the top of the script _after directives_ (or `clean all`)
+
+- Close WUT.
+
+<br/>
+
+## Files / Folders
+
+You will be confused for the first time for the deference between `variableID` an `[variableID]`
+
+- `variableID` means you need to use the variable value as string / number / path ..etc
+
+- `[variableID]` means you want to deal with the variable as object and use more advanced options
+
+for files and folders in many commands you need to pass the file/folder ID as object `[variableID]`
+
+I have made many solutions to make it easy to use, so there will be some alternate options to call command on file/folder by it's path and commander will search for it in cache storage and deal with it as object.
+
+**Note:** You cannot deal with files/folders with direct path without calling *file/folder picker* it's UWP security restrictions
+
+**Exception 1**: You _will be able_ deal with the files/folders with direct path through telnet (batch script)
+
+**Exception 2**: Bundled scripts can help you to solve the access if your script contains multiple files.
+
+
 <br/>
 
 ***
