@@ -415,6 +415,9 @@ I have made many solutions to make it easy to use, so there will be some alterna
 
 **Exception 2**: Bundled scripts can help you to solve the access if your script contains multiple files.
 
+**Constants:** You can use any location constant as object like `[$ScriptLocation]` if you want to use it in advanced commands.
+
+
 <br/>
 
 ## Strings
