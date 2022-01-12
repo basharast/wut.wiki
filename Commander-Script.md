@@ -42,7 +42,10 @@ If the command defined with custom ID, the ID should be like:
 
 the reason you should add ID between '`[...]`' is to prevent the **ID** from getting replaced by it's value during the compiling, but if you want to use it's value you can place it anywhere you want without brackets.
 
-**Note:** unlike batch script where `[]` means optional param, here in Commander means use the variable as _object_ instead of _value_ more details below at 'Storage' section
+**Note:** unlike batch script where `[]` means optional param, here in Commander means:
+
+- Command / Variable ID definition 
+- Use the variable as _object_ instead of _value_ more details below at 'Storage' section
 
 
 <br/>
