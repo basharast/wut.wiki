@@ -386,7 +386,7 @@ there is two ways to clean the cache:
 
 ## Files / Folders
 
-You will be confused for the first time for the deference between `variableID` an `[variableID]`
+You will be confused for the first time about the deference between `variableID` and `[variableID]`
 
 - `variableID` means you need to use the variable value as string / number / path ..etc
 
