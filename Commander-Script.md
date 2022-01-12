@@ -47,7 +47,7 @@ the reason you should add ID between '`[...]`' is to prevent the **ID** from get
 - Command / Variable ID definition 
 - Use the variable as _object_ instead of _value_ more details below at 'Storage' section
 
-The `[ID]` will handle the output like, 
+The `[ID]` will handle: 
 
 - Storage object (file, folder)
 - Variable value
