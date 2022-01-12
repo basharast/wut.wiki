@@ -409,6 +409,8 @@ for files and folders in many commands you need to pass the file/folder ID as ob
 
 I have made many solutions to make it easy to use, so there will be some alternate options to call command on file/folder by it's path and commander will search for it in cache storage and deal with it as object.
 
+<br/>
+
 **Note:** You cannot deal with files/folders with direct path without calling *file/folder picker* it's UWP security restrictions
 
 **Exception 1**: You _will be able_ deal with the files/folders with direct path through telnet (batch script)
