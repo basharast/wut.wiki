@@ -402,6 +402,40 @@ I have made many solutions to make it easy to use, so there will be some alterna
 
 **Exception 2**: Bundled scripts can help you to solve the access if your script contains multiple files.
 
+<br/>
+
+## Strings
+
+Commander based on direct text replacement, so you may get into some issue if you tried to use multiple lines text in some commands.
+
+**Example**:
+
+- You may get large content from _file_ or _response_
+- You need to use `if` to check if the file contains `x` value
+
+Wrong usage (it will broke the compiling):
+
+```
+if(fileContents~x){
+
+}
+```
+
+Correct usage:
+
+```
+if([fileContents]~x){
+
+}
+```
+
+as you see, we inform Commander to get `[fileContents]` from storage and deal with it's value internally without placing the value into the runtime output.
+
+
+
+
+
+
 
 <br/>
 
