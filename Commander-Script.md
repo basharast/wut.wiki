@@ -429,12 +429,12 @@ Commander based on direct text replacement, so you may get into some issue if yo
 **Example**:
 
 - You may get large content from _file_ or _response_
-- You need to use `if` to check if the file contains `x` value
+- You need to use `is` to check if the file contains `x` value
 
-Wrong usage (it will broke the compiling):
+Wrong usage (it will break the compiling):
 
 ```
-if(fileContents~x){
+if fileContents~x{
 
 }
 ```
@@ -442,7 +442,7 @@ if(fileContents~x){
 Correct usage:
 
 ```
-if([fileContents]~x){
+is [fileContents]~x{
 
 }
 ```
