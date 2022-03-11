@@ -434,7 +434,7 @@ Commander based on direct text replacement, so you may get into some issue if yo
 Wrong usage (it will break the compiling):
 
 ```
-if fileContents~x{
+is fileContents~x{
 
 }
 ```
