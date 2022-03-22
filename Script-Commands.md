@@ -332,7 +332,7 @@ you can use the `[arrayID]` as string instead of ID, just write the `arrayID` wi
 
 **COMMAND STRUCTURE:**
 
-`unique [variableID];, [arrayID];, separator;,, sortType`
+`unique [variableID];, [arrayID];, separator;, sortType`
 
 _sortType: can be `aes` or `desc`_
 
