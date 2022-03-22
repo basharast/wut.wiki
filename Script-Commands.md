@@ -678,8 +678,8 @@ To get the current value use `$currentValue`
 * use '`size:fileID`'  to get file size formatted like **2.5 MB**
 * use '`sizelong:fileID`'  to get file size in bytes like **2500000**
 * use '`date:fileID`'  to get modified **date & time**
-* use '`nameonly:fileID`'  to get modified **date & time**
-* use '`extonly:fileID`'  to get modified **date & time**
+* use '`nameonly:fileID`'  to get name only **without extension**
+* use '`extonly:fileID`'  to get extension only
 
 ***
 
@@ -725,8 +725,8 @@ _File1Path, File2Path, File3Path_
 * use '`count:filesID`'  to get total files count
 * use '`date:filesID`'  to get modified date & time
 * use '`namesize:filesID`'  to get name and size in this format fileName (Size)
-* use '`nameonly:filesID`'  to get modified date & time
-* use '`extonly:filesID`'  to get modified date & time
+* use '`nameonly:filesID`'  to get name only **without extension**
+* use '`extonly:filesID`'  to get extension only
 
 ***
 
