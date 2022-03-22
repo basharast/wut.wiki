@@ -370,7 +370,7 @@ you can use these values into `list` or `combo`
 
 if you want to remove `"` you can call `replace` command
 
-`replace [CountriesArray ];, ";,`  
+`replace [CountriesArray];, ";,`  
 
 then the output will be:
 
