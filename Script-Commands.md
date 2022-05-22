@@ -297,6 +297,8 @@ most array commands will give you the option to set the separator char
 
 `count [variableID];, [targetID];, separator`
 
+- Set separator as `#links` to extract links from the content (**1.3.0+**)
+
 ***
 
 `subarr`: get sub array using start, end index 
@@ -623,7 +625,7 @@ To get the current value use `$currentValue`
 
 - You can run cmd commands directly
 - You can use skip, break in-commands
-- You can set separator to `#links` to extract links from the content (**1.3.0+**)
+- Set separator as `#links` to extract links from the content (**1.3.0+**)
 
 `skip`: will skip the current iteration
 
