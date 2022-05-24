@@ -1800,6 +1800,14 @@ if any wrong value entered for min or max default values will be used
 
 ***
 
+`premove`: remove value from app data
+
+**COMMAND STRUCTURE:**
+
+`premove [variableID]`
+
+***
+
 `zip`: used to zip folder
 
 **COMMAND STRUCTURE:**
