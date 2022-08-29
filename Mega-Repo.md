@@ -5,6 +5,8 @@ the user will be able to create his own authentication service using simple `php
 
 <a href="https://github.com/basharast/wut/blob/main/app/auth.7z">Click here to download the file</a>
 
+**NOTE:** Repos with authentication supported only in 1.4.6+
+
 ## Setup API
 
 After downloading the `php` file, you will find `array` at the top
