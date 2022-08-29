@@ -45,8 +45,8 @@ and **BE SURE** the hosting server must support `php` otherwise it will not work
 
 In general WUT will hash256 the `user` and `key` and send them as **POST** request to the `php` file
 
-- `zKu`: hashed username
-- `xRa`: hashed key
+- `$_POST['zKu']`: hashed username
+- `$_POST['xRa']`: hashed key
 
 
 <br/>
