@@ -29,6 +29,7 @@ there are a lot of tools online to do that like <a href="https://coding.tools/sh
 
 user the same method to add more users
 
+
 ```
 $users["new user sha256"] = "new key 256";
 $users["new user sha256"] = "new key 256";
@@ -36,7 +37,9 @@ $users["new user sha256"] = "new key 256";
 
 after you prepared your file, upload it to your website or anywhere you can access to it via link
 
-and **NOTE** the hosting server must support `php` otherwise it will not work
+and **BE SURE** the hosting server must support `php` otherwise it will not work
+
+**NOTE:** you can make your own way to deal with this process I just made simple file for anyone to use
 
 
 ## Generate
