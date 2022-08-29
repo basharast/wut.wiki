@@ -29,7 +29,7 @@ as you can see you have to encode your users data with sha256
 
 there are a lot of tools online to do that like <a href="https://coding.tools/sha256">this</a>
 
-user the same method to add more users
+use the same method to add more users
 
 
 ```
