@@ -41,6 +41,13 @@ and **BE SURE** the hosting server must support `php` otherwise it will not work
 
 **NOTE:** you can make your own way to deal with this process I just made simple file for anyone to use
 
+In general WUT will hash256 the `user` and `key` and send them as **POST** request the `php` file
+
+- `zKu`: hashed username
+- `xRa`: hashed key
+
+
+<br/>
 
 ## Generate
 1- Generate new repo from **Utilities**
