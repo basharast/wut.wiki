@@ -1,7 +1,15 @@
 # Secure Repo
 This feature made to help content creators to protect their own files and share it with limited users
 
-the user will be able to create his own authentication service using simple `php` file
+## Try it first
+
+<a href="https://github.com/basharast/wut/blob/main/app/Authentication Repo.wut">Download this test repo</a>
+
+- **User:** test
+- **Key:** 111
+
+
+Repo owner will be able to create custom authentication service using simple `php` file
 
 <a href="https://github.com/basharast/wut/blob/main/app/auth.7z">Click here to download the file</a>
 
