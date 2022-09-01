@@ -5,6 +5,8 @@ made to be similar to Batch script as it will provide a GUI solution for those w
 
 As partial solution to avoid UWP restriction.. if your script will deal with batch script get **Telnet Server** from <a href="https://github.com/basharast/TelnetServer">Here</a>
 
+# Telnet
+
 To allow the app for using telnet under **localhost** please run the following command in **Command Prompt** as Administrator
 
 ### WUT Full (Sideload)
