@@ -34,5 +34,16 @@ Telnet access disabled by default and cannot be used until the user installed te
 otherwise ALL features marked with "TELNET" are not active and will not work.
 
 
+## Browser
+
+WUT browser based on WebView1, it doesn't by default collect any data about your usage
+
+even the protection layer made to work built-in (offline) from internal lists
+
+and it doesn't send any request remotely to detect the block websites or to remove ads
+
+that doesn't mean websites cannot collect your data or your cookies, WUT cannot protect this part 100%.
+
+
 If you have any request or concern please contact:
 services@astifan.online
