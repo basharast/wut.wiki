@@ -4,8 +4,22 @@ this solution will help you to avoid this issue, beside it's much better to hand
 
 all you need is to do the following:
 
+## Latest Releases
+
 - Create empty file
 - rename it like: `github#username#reponame#Latest`
+
+## Custom Release
+
+- Create empty file
+- rename it like: `github#username#reponame#tag`
+
+## Direct File
+
+- Create empty file
+- rename it like: `github#username#reponame#%file.ext`
+- or: `github#username#reponame#%folder1%folder2%file.ext`
+
 
 this item will appear between the files as normal file, when the user tried to download it 
 
