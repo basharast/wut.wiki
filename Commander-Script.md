@@ -13,10 +13,6 @@ To allow the app for using telnet under **localhost** please run the following c
 
 `checknetisolation loopbackexempt -a -n=WinUniversalTool_eyr0bca9nc39y`
 
-### WUT Pro
-
-`checknetisolation loopbackexempt -a -n=62223BasharAstifan.WindowsUniversalTool_hj8xdmm31zwmc`
-
 ### WUT Lite
 
 `checknetisolation loopbackexempt -a -n=62223BasharAstifan.UniversalToolWUT_hj8xdmm31zwmc`
