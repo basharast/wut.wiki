@@ -25,3 +25,10 @@ this item will appear between the files as normal file, when the user tried to d
 
 it will fetch the latest release from the target repo.
 
+## File Name
+
+By default the file will get auto name like `WUT (Latest)` based on Repo name and target tag
+
+but if you want to make your own custom name add it first like:
+
+`customName#github#username#reponame#Latest`
