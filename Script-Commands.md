@@ -82,6 +82,9 @@ to call the function use `call` command:
 **EXAMPLE (With Parameters):**
 `call [variableID]|paramName1:Value|paramName2:Value..etc`
 
+**NOTE:**
+Don't define function inside statement
+
 ***
 
 `call`: run commander command from variable
