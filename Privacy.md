@@ -69,6 +69,8 @@ that doesn't mean websites cannot collect your data or your cookies, WUT cannot 
 
 `picturesLibrary:` Used for unsplash downloads only
 
+`userAccountInformation (XBOX):` Used for packages installation/launch only
+
 `Microphone (If any):` Used for SpeechRecognizer (Commander) only
 
 
