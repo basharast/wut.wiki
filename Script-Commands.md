@@ -1232,6 +1232,16 @@ this command for `downloadf` / `downloadfd` / `response` commands only
 
 `luri uri`
 
+***
+
+`lurif`: used to launch app with file attachment by URI
+
+**COMMAND STRUCTURE:**
+
+`lurif uri;, [fileID]`
+
+This command available from 1.4.21+
+
 
 <br/>
 
