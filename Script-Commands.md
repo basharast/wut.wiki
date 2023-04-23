@@ -1239,6 +1239,19 @@ this command for `downloadf` / `downloadfd` / `response` commands only
 
 # Queue
 
+`register`:  used to register package by `AppxManifest.xml`
+
+**COMMAND STRUCTURE:**
+
+`queuef [resultID];, fullpath;, devmode`
+
+`devmode`: 1 (developer mode), 0 (normal mode)
+
+`resultID` will handle the output result
+
+this command available in 1.4.21+
+
+***
 
 `queuef`:  used to queue file inside folder
 
