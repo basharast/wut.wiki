@@ -27,6 +27,6 @@ Start from WUT 1.4.21 you will be able to register packages as developer mode
 
 to keep the packages functioning you must understand the following:
 
-- WUT will extract the package to `Documents->RegisteredPackages`
+- WUT will extract the package to `Documents->WUTPackages`
 - The package will be registered from this folder
 - You shouldn't remove/move this folder
