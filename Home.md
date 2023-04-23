@@ -31,3 +31,4 @@ to keep the packages functioning you must understand the following:
 - The package will be registered from this folder
 - You shouldn't remove/move this folder
 - Developer mode must be enabled on your system ([Click here](https://learn.microsoft.com/en-us/gaming/game-bar/guide/developer-mode))
+- External storage is not supported
