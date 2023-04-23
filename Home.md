@@ -23,7 +23,7 @@ You can use the following URIs to invoke WUT on specific commands:
 
 ## Register Packages
 
-Start from WUT 1.4.21 you will be able to register packages as developer mode
+Starting from WUT 1.4.21 you will be able to register packages as developer mode
 
 to keep the packages functioning you must understand the following:
 
