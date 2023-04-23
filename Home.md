@@ -20,3 +20,13 @@ You can use the following URIs to invoke WUT on specific commands:
 - `wuts::FileToken` or `wuts:FileToken`: Invoke WUT files manager [Checkout [SharedStorage](https://learn.microsoft.com/en-us/uwp/api/windows.applicationmodel.datatransfer.sharedstorageaccessmanager)]
 - `wut::FileURL` or `wut:FileURL`: Invoke WUT file download manager
 - `wuti::FileID` or `wuti:FileID`: Invoke WUT file locator [ID can be copied while sharing from WUT]
+
+## Register Packages
+
+Start from WUT 1.4.21 you will be able to register packages as developer mode
+
+to keep the packages functioning you must understand the following:
+
+- WUT will extract the package to `WUT->Downloads->RegisteredPackages`
+- The package will be registered from this folder
+- You shouldn't remove/move this folder
