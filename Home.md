@@ -12,6 +12,24 @@ Welcome to the WUT wiki!
 
 <a href="https://github.com/basharast/wut/tree/main/Commander">Commander Demos</a>
 
+## Installation Steps
+- Install `Dependencies`
+--- If you got error that package in use then you already have it, ignore this step
+
+
+## WindowsRT & WOA
+- Inside `Extras` there is `.bat` file 
+- This file made to simplify the installation, it will auto install the certificate then will open package installer
+
+## Other Devices
+- Install `WUT_1.4.21.0_[ARM].cer` as `Local Machine` -> `Trusted People`
+
+![Certificate](https://user-images.githubusercontent.com/3244951/236830326-98815744-d622-4c7f-a6cf-309492c6f4fe.jpg)
+
+- Install the package `WUT_1.4.21.0_[ARM].appx` 
+- Done
+
+
 ## Integrate your app with WUT
 
 You can use the following URIs to invoke WUT on specific commands:
