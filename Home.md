@@ -17,7 +17,7 @@ Welcome to the WUT wiki!
 --- If you got error that package in use then you already have it, ignore this step
 
 
-## WindowsRT & WOA
+## WindowsRT, WOA & Desktop
 - Inside `Extras` there is `.bat` file 
 - This file made to simplify the installation, it will auto install the certificate then will open package installer
 
