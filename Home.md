@@ -18,7 +18,7 @@ Welcome to the WUT wiki!
 
 
 ## WindowsRT, WOA & Desktop
-- Inside `Extras` there is `.bat` file 
+- Inside `Extras` (Or near to the appx) there is `.bat` file 
 - This file made to simplify the installation, it will auto install the certificate then will open package installer
 
 ## Other Devices
