@@ -9,10 +9,13 @@ As partial solution to avoid UWP restriction.. if your script will deal with bat
 
 To allow the app for using telnet under **localhost** please run the following command in **Command Prompt** as Administrator
 
-### WUT Loopback
+### WUT Loopback (Full Version)
 
 `checknetisolation loopbackexempt -a -n=WinUniversalTool_eyr0bca9nc39y`
 
+### WUT Loopback (Mini Version)
+
+`checknetisolation loopbackexempt -a -n=wut-mini-c6a2-4aa6-ba56-aac52eae8cb6_44kb9g2z2a90y`
 
 # Contents
 - Structure
