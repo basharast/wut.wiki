@@ -2,6 +2,8 @@ Welcome to the WUT wiki!
 
 ## Important links
 
+<a href="https://github.com/basharast/wut/wiki/Credits">Credits</a>
+
 <a href="https://github.com/basharast/wut/wiki/Content">Content Policy</a>
 
 <a href="https://github.com/basharast/wut/wiki/Privacy">Privacy Policy</a>
