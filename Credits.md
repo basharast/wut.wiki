@@ -104,7 +104,7 @@ Thanks to [יוסי חיים הכהן](https://github.com/YOSI-COHEN)
 - [StoreDev](https://github.com/StoreDev/StoreLib) for StoreLib
 - [Media Explorer](https://github.com/mediaexplorer74/StoreApp) for StoreApp
 - [Bar Arnon,OMANSAK](https://github.com/omansak/libvideo) for VideoLibrary
-- [rootasjey](https://github.com/rootasjey/Hangon) for Hangon Unslpash Client
+- [Jeremie Corpinot](https://github.com/rootasjey/Hangon) for Hangon Unslpash Client
 - [Gustave Monce](https://github.com/gus33000) for SoReFetch
 - [Rene Lergner](https://github.com/ReneLergner) for FFU Downloader
 - [Ilya Meyta](https://github.com/Grizley56) for Translate Languages list
