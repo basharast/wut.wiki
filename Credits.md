@@ -2,7 +2,7 @@
 
 WUT was subject to heavy development for years, despite that I wrote the whole code
 
-but I value every line I got from the online solution or even as base idea
+but I value every line I got from the online solutions or even as base idea
 
 this tool wasn't possible without many suggestions, ideas and libraries
 
