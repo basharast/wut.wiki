@@ -50,7 +50,7 @@ Many thanks to [Danprice142](https://github.com/danprice142) for his suggestions
 
 WUT original icons by [vantler](https://www.deviantart.com/vantler/art/Lumicons-662277185), 
 
-OS-ike icons thanks to Microsoft.
+OS-ike icons thanks to [Click here](https://github.com/basharast/wut/wiki/Credits#extra-icons).
 
 WUT logo by [trustha](https://elements.envato.com/user/trustha)
 
