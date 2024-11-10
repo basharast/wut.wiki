@@ -15,7 +15,7 @@ To allow the app for using telnet under **localhost** please run the following c
 
 ### WUT Loopback (Mini Version)
 
-`checknetisolation loopbackexempt -a -n=wut-mini-c6a2-4aa6-ba56-aac52eae8cb6_44kb9g2z2a90y`
+`checknetisolation loopbackexempt -a -n=wut-mini-c6a2_44kb9g2z2a90y`
 
 # Contents
 - Structure
