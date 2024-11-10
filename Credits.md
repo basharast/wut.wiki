@@ -117,7 +117,7 @@ Thanks to [יוסי חיים הכהן](https://github.com/YOSI-COHEN)
 - [Microsoft, Andrew Whitechapel](https://github.com/microsoft/AppModelSamples) for Task Manager
 - [DuckDuckGo](https://api.duckduckgo.com/api) for Autocomplete API
 - [Saransh Sinha, Hamdi Hlila](http://www.sookbit.com/) for Browser HTMl templates
-- [Görsel Kıraş](https://social.msdn.microsoft.com/profile/görselkıraş) for DownloadTime Math
+- [Görsel Kıraş](https://social.msdn.microsoft.com/profile/görsel%20kıraş) for DownloadTime Math
 - [Pierpaolo Romanelli](https://www.codeproject.com/script/Membership/View.aspx?mid=675713) for Bookmarks Parser
 - [ata6502](https://social.msdn.microsoft.com/profile/ata6502) for Collapsed Groups
 - [René Espenhahn](https://github.com/Novan123) for Share Solution
