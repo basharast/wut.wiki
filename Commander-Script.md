@@ -22,7 +22,7 @@ To allow the app for using telnet under **localhost** please run the following c
 - Constants
 - Directives
 - Tricks
-- <a href="https://github.com/basharast/wut/wiki/Script-Commands">Commands<a>
+- <a href="https://github.com/basharast/wut/wiki/Script-Commands">Commands</a>
 
 
 ## Structure
