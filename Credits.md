@@ -22,7 +22,7 @@ By [Bashar Astifan](https://github.com/basharast)
 
 ### Research
 
-Thanks to [Empyreal96](https://empyreal96.github.io/) for helping in the research with many parts of WUT during the development
+Thanks to [Empyreal96](https://github.com/Empyreal96) for helping in the research with many parts of WUT during the development
 
 
 ***
