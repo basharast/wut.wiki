@@ -3,7 +3,7 @@ Commander script built to expose C# functions with simple instructions, and mix 
 
 made to be similar to Batch script as it will provide a GUI solution for those who need to make their scripts more easy to use.
 
-As partial solution to avoid UWP restriction.. if your script will deal with batch script get **Telnet Server** from <a href="https://github.com/basharast/TelnetServer">Here</a>
+As partial solution to avoid UWP restriction.. if your script will deal with batch script get **Telnet Server** from <a href="https://github.com/basharast/wut/tree/main/srcs/Telnet">Here</a>
 
 # Telnet
 
